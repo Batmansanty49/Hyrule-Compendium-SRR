@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Hyrule Compendium</string>
+    <string name="app_logo_desc">Hyrule Compendium Logo</string>
+    <string name="full_list_title">Explore Compendium</string>
+    <string name="view_all_button">Show More (%1$d total)</string>
+
+    <string name="login_subtitle1">Welcome traveler</string>
+    <string name="login_subtitle2">Discover the world of The Legend of Zelda in detail</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="error_empty_fields">Please fill in all fields.</string>
+    <string name="error_invalid_email">Please enter a valid email address.</string>
+    <string name="error_invalid_credentials">Invalid email or password.</string>
+
+    <string name="cat_creatures">Creatures</string>
+    <string name="cat_equipment">Equipment</string>
+    <string name="cat_materials">Materials</string>
+    <string name="cat_monsters">Monsters</string>
+    <string name="cat_treasure">Treasure</string>
+
+    <string name="detail_category_label">Category</string>
+    <string name="detail_description_label">Description</string>
+    <string name="detail_locations_label">Common Locations</string>
+    <string name="detail_no_locations">Unknown</string>
+
+    <string name="loading_message">Loading compendium data…</string>
+    <string name="error_no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="error_generic">Something went wrong while fetching data.</string>
+    <string name="retry_button">Retry</string>
+    <string name="back_content_desc">Back</string>
+
+    <string name="home_featured_title">Discover Hyrule</string>
+    <string name="shuffle_content_desc">Shuffle</string>
+    <string name="search_placeholder">Search compendium…</string>
+    <string name="clear_search_desc">Clear search</string>
+    <string name="categories_section_title">Categories</string>
+    <string name="results_section_title">Compendium Entries (%1$d)</string>
+    <string name="clear_filters_button">Clear All</string>
+    <string name="no_results_found">No entries match your current filter.</string>
+
+    <string name="quiz_section_title">Hyrule Trivia Challenge</string>
+    <string name="quiz_subtitle">Can you identify this entry?</string>
+    <string name="quiz_streak_label">Streak: %1$d</string>
+    <string name="quiz_correct_msg">Correct! Well done, Hero.</string>
+    <string name="quiz_wrong_msg">Not quite! It was %1$s.</string>
+    <string name="quiz_next_button">Next Challenge</string>
+
+    <string name="symbol_creatures">j</string>
+    <string name="symbol_equipment">h</string>
+    <string name="symbol_materials">q</string>
+    <string name="symbol_monsters">g</string>
+    <string name="symbol_treasure">k</string>
+
+    <string name="mute_music_desc">Mute music</string>
+    <string name="unmute_music_desc">Unmute music</string>
+
+    <string name="valid_email">tallercmovil@gmail.com</string>
+    <string name="valid_password">t4ll3rcm0v1l?</string>
+    <string name="location_bullet">•</string>
+</resources>
